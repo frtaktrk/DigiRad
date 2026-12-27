@@ -105,3 +105,4 @@ uv run python -m duman.ipsahibi_guncelle         # IP ağ ve ülke listesini yen
 
 ## Lisans
 © 2026 Fırat AKTÜRK. Tüm hakları saklıdır. Program ücretsiz kullanılabilir; satılamaz ve değiştirilmiş olarak dağıtılamaz. Koşullar [LISANS.txt](LISANS.txt) dosyasındadır. Kaynak kodun görünür olması açık kaynak lisansı verildiği anlamına gelmez. Üçüncü taraf bileşenler kendi lisanslarına tabidir.
+Thanks Claude:)
