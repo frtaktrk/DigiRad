@@ -1,0 +1,9 @@
+RTL-SDR için bu klasöre konacak dosyalar (64 bit):
+
+  rtlsdr.dll        alıcının sürücü kitaplığı
+  libusb-1.0.dll    rtlsdr.dll'nin kullandığı USB kitaplığı
+  diğer .dll'ler    pakette varsa (örneğin pthreadVC2.dll, msvcr100.dll) onları da kopyala
+  rtl_433.exe       isteğe bağlı, 433 MHz sensörler için
+
+Dosyaları yalnızca alıcını üreten firmanın veya projenin resmî sayfasından indir.
+RTL-SDR Blog V4 için V4 destekli sürüm gerekir; eski rtlsdr.dll yanlış frekans gösterebilir.

@@ -1,0 +1,14 @@
+.venv/
+veri/
+araclar/*
+!araclar/BENIOKU.txt
+ayarlar.json
+__pycache__/
+.pytest_cache/
+.superpowers/
+*.log
+build/
+dist/
+derleme/digirad.ico
+derleme/surum.txt
+UCUNCU_TARAF_LISANSLARI.txt

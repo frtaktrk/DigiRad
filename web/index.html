@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigiRad</title>
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
+<script type="importmap">{"imports":{"three":"/vendor/three/three.module.js","three/addons/controls/OrbitControls.js":"/vendor/three/OrbitControls.js"}}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="ust">
+  <h1 class="marka"><img src="simge.svg" alt="" width="26" height="26">DigiRad</h1>
+  <nav class="sekmeler" aria-label="Görünüm">
+    <button data-gorunum="cevre" aria-current="page">Çevre</button>
+    <button data-gorunum="nobet">Nöbet</button>
+    <button data-gorunum="kanallar">Kanallar</button>
+    <button data-gorunum="radyo">Radyo</button>
+    <button data-gorunum="ag">Bağlantılar</button>
+    <button data-gorunum="kayitlar">Kayıtlar</button>
+  </nav>
+  <ul class="kaynaklar" id="kaynaklar" aria-label="Alıcı durumu"></ul>
+  <div class="eylemler">
+    <button id="kayit">Kaydet</button>
+    <button id="duraklat">Duraklat</button>
+    <button id="tema">Gece</button>
+  </div>
+</header>
+<div id="serit" class="serit" role="status" hidden></div>
+<main>
+  <section class="gorunum" id="g-cevre" aria-label="Çevre haritası">
+    <div class="sahne" id="sahne"></div>
+    <p class="aciklama"><b>Yükseklik ölçülen sinyal gücüdür</b>, her eğri 10 dB. Merkeze uzaklık tahminîdir. Yön temsilîdir; yalnızca uydu ve uçakların yönü gerçektir.</p>
+    <div class="suzgec" id="suzgec"></div>
+    <div class="kamera"><button id="ustten">Üstten bak</button><button id="egik">Eğik bak</button></div>
+  </section>
+  <section class="gorunum kaydirmali" id="g-nobet" aria-label="Nöbet" hidden></section>
+  <section class="gorunum kaydirmali" id="g-kanallar" aria-label="WiFi kanalları" hidden></section>
+  <section class="gorunum kaydirmali" id="g-radyo" aria-label="Radyo" hidden></section>
+  <section class="gorunum kaydirmali" id="g-ag" aria-label="Bağlantılar" hidden></section>
+  <section class="gorunum kaydirmali" id="g-kayitlar" aria-label="Kayıtlar" hidden></section>
+  <aside class="yan" id="yan" aria-label="Bulgular ve cihazlar"></aside>
+</main>
+<noscript>DigiRad'ın çalışması için tarayıcıda JavaScript açık olmalı.</noscript>
+</body>
+</html>

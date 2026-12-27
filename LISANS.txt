@@ -1,0 +1,36 @@
+DigiRad Son Kullanıcı Lisans Anlaşması
+Sürüm 1.0, 27 Aralık 2026
+
+Telif hakkı © 2026 Fırat AKTÜRK. Tüm hakları saklıdır.
+
+Bu programı kullanarak aşağıdaki koşulları kabul etmiş olursun. Kabul etmiyorsan programı kullanma ve sil.
+
+1. Kullanım hakkı
+DigiRad'ı kendi bilgisayarlarında ücretsiz olarak kurabilir ve kullanabilirsin. Bu hak kişiye özeldir, devredilemez ve mülkiyet hakkı vermez.
+
+2. Kısıtlamalar
+Yazılı izin olmadan programı satamaz, kiralayamaz, değiştirilmiş olarak dağıtamaz veya kendi ürününmüş gibi sunamazsın. Yasanın açıkça izin verdiği durumlar dışında programı kaynak koduna geri dönüştüremezsin.
+
+3. Yasalara uygun kullanım
+DigiRad yalnızca çevrene herkese açık olarak yayılan sinyal bilgilerini okur; şifreli içeriği çözmez ve başka cihazlara bağlanmaz. Radyo dinleme, haberleşmenin gizliliği ve kişisel verilerin korunmasıyla ilgili yasalara uymak senin sorumluluğundadır. Programı başkalarını izinsiz izlemek için kullanamazsın.
+
+4. Gösterilen bilgilerin sınırları
+Uzaklıklar tahmindir. WiFi ve Bluetooth cihazlarının haritadaki yönü temsilîdir. "Olası takip etiketi" gibi bulgular kesin değildir. DigiRad can güvenliği, seyrüsefer, havacılık veya resmî ölçüm amacıyla kullanılamaz.
+
+5. Verilerin
+Program topladığı bilgileri bu bilgisayarda saklar ve geliştiriciye göndermez. Kaydettiğin dosyaların korunması senin sorumluluğundadır.
+
+6. Üçüncü taraf bileşenler
+Program açık kaynaklı bileşenler içerir. Bunlar kendi lisanslarına tabidir; metinleri UCUNCU_TARAF_LISANSLARI.txt dosyasındadır. RTL-SDR sürücüsü ve rtl_433 programa dahil değildir; onları eklersen kendi lisans koşulları geçerlidir.
+
+7. Garanti yoktur
+Program "olduğu gibi" sunulur. Hatasız veya kesintisiz çalışacağına ya da belirli bir amaca uygun olduğuna dair garanti verilmez.
+
+8. Sorumluluğun sınırı
+Yürürlükteki hukukun izin verdiği ölçüde, programın kullanımından veya kullanılamamasından doğan zararlardan geliştirici sorumlu tutulamaz. Bu madde, yasanın sınırlanmasına izin vermediği sorumlulukları kapsamaz.
+
+9. Sona erme
+Bu koşullara uymazsan kullanım hakkın kendiliğinden sona erer ve programı silmen gerekir.
+
+10. Uygulanacak hukuk
+Bu anlaşmaya Türkiye Cumhuriyeti hukuku uygulanır. Tüketici olarak yasadan doğan hakların saklıdır.
